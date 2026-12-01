@@ -1,0 +1,11 @@
+# Secrets: never commit these
+.env
+*.key
+
+# Python clutter
+__pycache__/
+.venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db
